@@ -46,3 +46,4 @@ Dockerfile
 # Cloudflare
 wrangler.toml
 bindings.sh
+functions/
